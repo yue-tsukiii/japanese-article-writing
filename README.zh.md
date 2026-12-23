@@ -28,7 +28,7 @@ git clone https://github.com/yue-tsukiii/japanese-article-writing.git ~/.claude/
 
 ## 常用商务日语
 
-[references/phrases.md](references/phrases.md) 按场景列了常用词汇：销售、会计、审批、人事、会议、项目、合同、数字、新闻稿、邮件等。
+[references/phrases.md](references/phrases.md) 按场景列了常用词汇：销售、会计、审批、人事、会议、项目、合同、数字、新闻稿、邮件等，还有部门、职位和 SaaS。[references/industries.md](references/industries.md) 是 24 个行业的词。
 
 ## 检查脚本
 

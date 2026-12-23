@@ -74,7 +74,7 @@ description: 写、改、审日语长文章的方法：note 文章、官网日�
 - 原因：为什么选这样，不选那样
 - 限度
 
-**用词**：[references/phrases.md](references/phrases.md) 按场景列了常用商务词汇（销售、会计、审批、人事、会议、新闻稿、邮件等），写哪种场景就看哪一节。
+**用词**：[references/phrases.md](references/phrases.md) 列了部门、职位、SaaS 和各种业务场景的常用词，[references/industries.md](references/industries.md) 列了 24 个行业的词。只看用得到的那一节，不用整份读。
 
 改写示范：
 

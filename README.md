@@ -30,7 +30,7 @@ The skill's own instructions are in Chinese. You can talk to Claude in any langu
 
 ## Business vocabulary
 
-[references/phrases.md](references/phrases.md) lists common business Japanese by situation: sales, accounting, approvals, HR, meetings, projects, contracts, results, press releases, email and more.
+[references/phrases.md](references/phrases.md) lists common business Japanese by situation: sales, accounting, approvals, HR, meetings, projects, contracts, results, press releases and email, plus departments, job titles and SaaS. [references/industries.md](references/industries.md) covers 24 industries.
 
 ## The check script
 

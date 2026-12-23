@@ -30,7 +30,7 @@ git clone https://github.com/yue-tsukiii/japanese-article-writing.git ~/.claude/
 
 ## ビジネス用語集
 
-[references/phrases.md](references/phrases.md) に、よく使う言葉を場面ごとに並べています。営業、経理、承認、人事、会議、プロジェクト、契約、数字、プレスリリース、メールなどです。
+[references/phrases.md](references/phrases.md) に、よく使う言葉を場面ごとに並べています。営業、経理、承認、人事、会議、プロジェクト、契約、数字、プレスリリース、メールのほか、部署、役職、SaaSの言葉もあります。[references/industries.md](references/industries.md) は24業種の用語集です。
 
 ## 確認用スクリプト
 
