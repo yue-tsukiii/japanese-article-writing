@@ -26,6 +26,10 @@ git clone https://github.com/yue-tsukiii/japanese-article-writing.git ~/.claude/
 4. **正文**：开头 300 字给数字或具体场面，再说结果，一段一件事，每段有一样具体的东西
 5. **检查**：小脚本找出过长的标题和段落，以及没有数字和原话、可能太空的段落
 
+## 常用商务日语
+
+[references/phrases.md](references/phrases.md) 按场面列了常用说法：以前怎么费劲、怎么改、数字、限度、引用、新闻稿。还有中文直译容易错的词、空话怎么换，以及采访和请人核稿的邮件。
+
 ## 检查脚本
 
 只需要 Python 3.9 以上，文章用 UTF-8。输出是中文。
