@@ -24,14 +24,14 @@ if m:
     x = re.search(r"^title:[ \t]*(.*)$", m.group(1), re.M)
     title = x.group(1).strip().strip("\"'") if x else ""
     t = t[m.end():]
-t = re.sub(r"^[ \t]*(```|~~~).*?^[ \t]*\1[^\n]*$", "", t, flags=re.S | re.M)  # 代码块不算正文
+t = re.sub(r"^[ \t]*(`{3,}|~{3,})[^\n]*\n.*?(?:^[ \t]*\1[`~]*[ \t]*$|\Z)", "", t, flags=re.S | re.M)  # 代码块不算正文
 t = re.sub(r"<!--.*?-->", "", t, flags=re.S)
 m = re.search(r"^# (.+)$", t, re.M)
 if m:
     title = m.group(1).strip()
     t = t[:m.start()] + t[m.end():]
 
-SKIP = re.compile(r"^(#{1,6}\s|[-*+・]\s*(?!\*)|>|\d+[.．)]\s+|【(?:画像|図)|!\[|\[[^\]]*\]\([^)]*\)$|キャプション|タグ[：:]|\*\*[^*]+\*\*$|https?://)")
+SKIP = re.compile(r"^(#{1,6}\s|[-*+]\s+|・|(?:[-*_]\s*){3,}$|>|\d+[.．)]\s+|【(?:画像|図)|!\[|\[[^\]]*\]\([^)]*\)$|キャプション|タグ[：:]|\*\*[^*]+\*\*$|https?://)")
 TABLE_RULE = re.compile(r"^\|?\s*:?-{2,}:?\s*(\|\s*:?-{2,}:?\s*)+\|?$")
 
 # 空行分段；段落里的换行接起来。表格、列表、小标题不算正文
@@ -43,7 +43,7 @@ for block in re.split(r"\n\s*\n", t):
     for l in lines:
         h = re.match(r"##\s+(.+)$", l)
         if h:
-            h2.append(h.group(1).strip())
+            h2.append(re.sub(r"\s+#+$", "", h.group(1)).strip())
         if SKIP.match(l) or l.startswith("|") or (table and "|" in l):
             if buf:
                 paras.append(buf)
@@ -53,8 +53,8 @@ for block in re.split(r"\n\s*\n", t):
     if buf:
         paras.append(buf)
 
-# 数字：阿拉伯数字，或汉字数字加单位（三件、二十人）。「一人ひとり」「一日中」这类不算
-NUM = re.compile(r"[0-9０-９]|[二三四五六七八九十百千万]+(?:件|人|名|社|日|時間|分|割|円|年|か月|カ月|週間|倍|回|台|枚|点)")
+# 数字：阿拉伯数字，或汉字数字加单位（三件、二十人）。「一人ひとり」「一日中」「十分な」这类不算
+NUM = re.compile(r"[0-9０-９]|(?!一人ひとり|一人一人|一日中|一人前|一人暮らし|万人|(?<![一二三四五六七八九])十分)[一二三四五六七八九十百千万]+(?:件|人|名|社|日|時間|分|割|円|年|か月|カ月|週間|倍|回|台|枚|点)")
 body = "".join(paras)
 out = []
 
@@ -89,15 +89,22 @@ if a.type != "knowledge":
         if re.fullmatch(r"はじめに|背景|概要|課題|効果|結果|実施内容|取り組み|まとめ|おわりに|最後に", h):
             out.append(f"小标题是栏目名：「{h}」")
 
-if "架空" in title + t:
+# 只在写明是虚构例子时查；「架空請求」这类词不算
+FICTION = re.compile(r"架空の(?:会社|企業|店|事務所|工場|病院|人物|例|事例|設定|話|ケース|シナリオ|[^。、\n]{0,12}(?:会社|社|店|事務所))|(?:会社|人物|例|事例|設定|話|内容)[^。\n]{0,8}架空|架空の例")
+QTY = r"[0-9０-９一二三四五六七八九十百]+(?:[.．][0-9０-９]+)?(?:時間|分|日|週間|か月|割|人|名|件|％|%)"
+EFFECT = re.compile(
+    rf"{QTY}(?:かかって|だった|あった)?[^。、]{{0,8}}から、?[^。、]{{0,12}}{QTY}[^。]{{0,6}}(?:に|へ|まで)"
+    rf"|{QTY}[^。]{{0,20}}(?:減|短縮|削減)|(?:減|短縮|削減)[^。]{{0,12}}{QTY}")
+told = "\n".join(l for l in t.split("\n") if not re.search(r"キャプション|画面|画像|動画|図[はの]", l))  # 图和视频的说明不算
+if FICTION.search(title + "\n" + told):
     for p in paras:
-        before = re.search(r"以前|かつて|これまで|従来", p) and len(re.findall(r"[0-9０-９]+(?:時間|分|割|人|名|件|％|%)", p)) >= 2
-        if before or re.search(r"[0-9０-９]+(?:時間|分|割|％|%)[^。]{0,20}(?:減|短縮|削減)", p):
+        before = re.search(r"以前|かつて|これまで|従来", p) and len(re.findall(QTY, p)) >= 2
+        if before or EFFECT.search(p):
             out.append(f"虚构的例子里有像效果的数字，读者会当真：{p[:32]}…")
 
 plain = re.sub(r"「[^」]*」|『[^』]*』", "", "\n".join(paras))  # 引语不算文体
 desu = len(re.findall(r"(?:です|ます|ました|ません|でした|でしょう|ください)。", plain))
-da = len(re.findall(r"(?:だ|である|(?<!ま)(?<!で)した|する|(?<!はい)ない|った|いる)。", plain))
+da = len(re.findall(r"(?:だ|である|(?<!ま)(?<!で)した|する|ない|った|いる)。", plain))
 if min(da, desu) >= 4:
     out.append(f"文体可能混用：である系 {da} 句，です・ます系 {desu} 句")
 
