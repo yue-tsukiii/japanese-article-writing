@@ -74,7 +74,7 @@ description: 写、改、审日语长文章的方法：note 文章、官网日�
 - 原因：为什么选这样，不选那样
 - 限度
 
-**说法**：写正文、改正文前读 [references/phrases.md](references/phrases.md)，里面按场面列了常用商务日语，还有中文直译容易错的词、倍数和比例的写法、空话怎么换。从中文素材写日语时一定要看第 1 节和第 4 节。
+**用词**：[references/phrases.md](references/phrases.md) 按场景列了常用商务词汇（销售、会计、审批、人事、会议、新闻稿、邮件等），写哪种场景就看哪一节。
 
 改写示范：
 

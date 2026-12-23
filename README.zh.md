@@ -28,7 +28,7 @@ git clone https://github.com/yue-tsukiii/japanese-article-writing.git ~/.claude/
 
 ## 常用商务日语
 
-[references/phrases.md](references/phrases.md) 按场面列了常用说法：以前怎么费劲、怎么改、数字、限度、引用、新闻稿。还有中文直译容易错的词、空话怎么换，以及采访和请人核稿的邮件。
+[references/phrases.md](references/phrases.md) 按场景列了常用词汇：销售、会计、审批、人事、会议、项目、合同、数字、新闻稿、邮件等。
 
 ## 检查脚本
 

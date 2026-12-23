@@ -28,9 +28,9 @@ The skill's own instructions are in Chinese. You can talk to Claude in any langu
 4. **Text**: a number or a concrete scene, then the result, in the first 300 characters, one point per paragraph, something concrete in every paragraph
 5. **Check**: a small script flags long titles, long paragraphs and paragraphs with no number or quote, which may be too vague
 
-## Business phrases
+## Business vocabulary
 
-[references/phrases.md](references/phrases.md) lists common business Japanese by situation: describing the old way, the change, the numbers, the limits, quoting people and writing press releases. It also covers words that go wrong when translated from Chinese, vague phrases to replace, and emails for asking questions and checking a draft.
+[references/phrases.md](references/phrases.md) lists common business Japanese by situation: sales, accounting, approvals, HR, meetings, projects, contracts, results, press releases, email and more.
 
 ## The check script
 
