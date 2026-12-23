@@ -23,15 +23,16 @@ git clone https://github.com/yue-tsukiii/japanese-article-writing.git ~/.claude/
 1. **素材**：谁、之前、做法、出错、之后、限度
 2. **类型**：一篇只做一种。案例、知识文、观点文、新闻稿，各有自己的顺序
 3. **标题和小标题**：只读小标题，也能懂全文
-4. **正文**：开头 300 字给数字和结果，一段一件事，每段有一样具体的东西
-5. **检查**：小脚本找出过长的标题和段落，以及没有具体内容的段落
+4. **正文**：开头 300 字给数字或具体场面，再说结果，一段一件事，每段有一样具体的东西
+5. **检查**：小脚本找出过长的标题和段落，以及没有数字和原话、可能太空的段落
 
 ## 检查脚本
 
-只需要 Python 3。
+只需要 Python 3.9 以上，文章用 UTF-8。输出是中文。
 
 ```bash
-python3 scripts/check_article.py 文章.md --type case --avoid "—,24時間"
+python3 "$HOME/.claude/skills/japanese-article-writing/scripts/check_article.py" \
+  文章.md --type case --avoid "—,24時間"
 ```
 
 它只给线索，不打分。
@@ -42,8 +43,8 @@ python3 scripts/check_article.py 文章.md --type case --avoid "—,24時間"
 
 ## 写法从哪来
 
-2026 年 12 月读的 note 热门文章、PR TIMES 新闻稿和官方写作指南、日经报道，还有日本 SaaS 公司的 blog 和客户案例。样本不多，当成常见做法看，不是证明过的规律。文中引用的文章标题归原作者所有。
+2026 年 12 月读的 note 热门文章、PR TIMES 新闻稿和官方写作指南、日经报道，还有日本 SaaS 公司的 blog 和客户案例。样本不多，当成常见做法看，不是证明过的规律。链接在 [references/sources.md](references/sources.md)。
 
 ## 许可
 
-MIT
+说明和脚本用 MIT。引用的文章标题归原作者所有，不在许可范围内。

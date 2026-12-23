@@ -25,15 +25,16 @@ The skill's own instructions are in Chinese. You can talk to Claude in any langu
 1. **Material**: who, before, what was done, what went wrong, after, limits
 2. **Type**: one per article. Customer story, search article, opinion piece or press release, each with its own order of sections
 3. **Title and headings**: read the headings alone and you should get the whole story
-4. **Text**: a number and the result in the first 300 characters, one point per paragraph, something concrete in every paragraph
-5. **Check**: a small script flags long titles, long paragraphs and paragraphs with nothing concrete in them
+4. **Text**: a number or a concrete scene, then the result, in the first 300 characters, one point per paragraph, something concrete in every paragraph
+5. **Check**: a small script flags long titles, long paragraphs and paragraphs with no number or quote, which may be too vague
 
 ## The check script
 
-Needs only Python 3.
+Needs Python 3.9 or later and nothing else. Articles must be UTF-8. The output is in Chinese.
 
 ```bash
-python3 scripts/check_article.py article.md --type case --avoid "—,24時間"
+python3 "$HOME/.claude/skills/japanese-article-writing/scripts/check_article.py" \
+  article.md --type case --avoid "—,24時間"
 ```
 
 It gives hints, not a score.
@@ -44,8 +45,8 @@ Put them in `references/house.md`: names, words to avoid, who checks the facts. 
 
 ## Where it comes from
 
-Patterns from popular note articles, PR TIMES releases and its official writing guides, Nikkei reports, and the blogs and customer stories of Japanese SaaS companies, read in December 2026. The sample is small, so treat them as common practice, not proven rules. Article titles are quoted as examples and belong to their authors.
+Patterns from popular note articles, PR TIMES releases and its official writing guides, Nikkei reports, and the blogs and customer stories of Japanese SaaS companies, read in December 2026. The sample is small, so treat them as common practice, not proven rules. Links are in [references/sources.md](references/sources.md).
 
 ## License
 
-MIT
+MIT, for the instructions and the script. Quoted article titles belong to their authors and are not covered.

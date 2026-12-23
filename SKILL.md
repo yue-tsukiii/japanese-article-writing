@@ -1,6 +1,6 @@
 ---
 name: japanese-article-writing
-description: 写、改、审日语长文章的方法：note 文章、官网日语 blog、客户案例（導入事例）、PR TIMES 新闻稿和故事稿。先查素材够不够，再定文章类型、标题、结构、段落，最后检查。Use this whenever someone wants to write, rewrite, outline, title or review a Japanese article for a business audience, or says a Japanese draft is thin, boring, "不扎实", "不吸引人", "没内容", "像说明书", even if they only paste a draft or a title and ask 怎么样. 触发词：日语文章、日语 note、日语 blog、導入事例、プレスリリース、記事を書く、記事の構成、タイトル案、见出し、文章结构、改标题。Not for short social posts, ad copy, landing-page copy, or line-level polish of a finished text (yomiyasu does that last step).
+description: 写、改、审日语长文章的方法：note 文章、官网日语 blog、客户案例（導入事例）、PR TIMES 新闻稿和故事稿。先查素材够不够，再定文章类型、标题、结构、段落，最后检查。Use this whenever someone wants to write, rewrite, outline, title or review a Japanese article for a business audience, or says a Japanese draft is thin, boring, "不扎实", "不吸引人", "没内容", "像说明书", even if they only paste a draft or a title and ask 怎么样. 触发词：日语文章、日语 note、日语 blog、導入事例、プレスリリース、記事を書く、記事の構成、タイトル案、見出し、日语文章的结构、改日语标题。Not for short social posts, ad copy, landing-page copy, or line-level polish of a finished text (that is a proofreading step).
 ---
 
 # 日语文章写作
@@ -9,7 +9,7 @@ description: 写、改、审日语长文章的方法：note 文章、官网日�
 
 ## 1. 先查素材
 
-动笔前填这张表，每格写明出处（谁说的、哪份记录）：
+先大致判断是哪种文章（见第 2 节），再查那一种要的素材。案例和故事稿填这张表，每格写明出处（谁说的、哪份记录）：
 
 | 要素 | 要什么 |
 |---|---|
@@ -21,6 +21,7 @@ description: 写、改、审日语长文章的方法：note 文章、官网日�
 | 限度 | 没做到的，还得人做的，数字不能怎么理解 |
 
 - 缺「谁」「之前」「之后」中任何一项，就写不成案例。用户说要整篇也一样，不要自己补。这时交三样：要问的问题（写清该问谁，不知道就写哪个岗位的人）、3 个标题、大纲；已有事实撑得住的段落可以先写，缺的地方标【要素材：缺什么】。
+- 观点文要有作者自己的经历或证据，没有就问，不能替他编。新闻稿要有：谁、什么时候、做了什么、数字的口径、可以引用的话。
 - 知识文不需要当事人，但要有至少一样自己查出来的东西：调查、实测、逐个核对的比较表，或官方一手资料。
 - 虚构的公司只能用来演示步骤，并写明是虚构的。它的数字（「1 小时变 20 分钟」）不能当效果写，读者会当成真的；自己按假设乘出来的数也一样。
 - 「出错」写工作过程里的错，以及怎么发现、怎么改。不要拿发布方自己产品的短板当主线。
@@ -36,7 +37,7 @@ description: 写、改、审日语长文章的方法：note 文章、官网日�
 | 观点文 | 还没想买的人 | note | [references/opinion.md](references/opinion.md) |
 | 新闻稿、故事稿 | 记者、业界 | PR TIMES | [references/press.md](references/press.md) |
 
-选好后只读对应的那一份，里面有节的顺序、标题样子和真实例子。
+选好后只读对应的那一份，里面有节的顺序、标题样子和真实例子。那一份和下面的通用写法不一样时，以那一份为准，比如新闻稿的标题可以到 65 字、产品就写在第一段。
 
 如果有 `references/house.md`，也读它。那里放你自己的规则，比如公司名怎么写、哪些词不用、谁来核事实。没有就跳过。
 
@@ -49,7 +50,7 @@ description: 写、改、审日语长文章的方法：note 文章、官网日�
 3. 一眼看不出「谁做成了什么」或「能查到什么」，就重写
 
 - 案例写数字的变化，或当事人每天说的一句话。知识文用搜索词开头。观点文写心里的疑问。
-- 40 字左右，最长 60 字。
+- 40 字左右，最长 60 字（新闻稿 65 字）。
 - 不拿只有看完全文才懂的小细节当标题，也不用「〜を変える」「〜の未来」这种谁都能用的话。
 
 小标题写结论或意外，别写栏目名：「自動で消し込まず、全件を実績と照合した」比「実施内容」好。把小标题连起来读一遍，能复述全文才算过。知识文的小标题要含搜索词，可以平一些。
@@ -77,9 +78,9 @@ description: 写、改、审日语长文章的方法：note 文章、官网日�
 
 > 空：AIを活用することで、棚卸しの業務が大幅に効率化されました。担当者の負担も軽減され、より重要な業務に集中できるようになっています。
 >
-> 实（数字是示范，换成真素材）：月末の棚卸しにかかる時間は、2日から半日に減った。倉庫の写真から数を読み取る作業をAIに移し、人は帳簿と3個以上ずれた棚だけを数え直している。ただし、冷凍庫の中は霜で写真が読めず、いまも全部を手で数える。
+> 实（数字是示范，换成真素材）：月末の棚卸しにかかる時間は、2日から半日に減った。倉庫の写真から数を読み取る作業をAIに移し、人は帳簿の在庫数と3個以上の差が出た棚だけを数え直している。ただし、冷凍庫の中は霜で写真から個数を判別できず、いまも全部を手で数える。
 
-**结尾**：结果 → 还没解决的 → 读者今天能做的第一步 → 链接。自家产品放最后，一段以内。不要把正文再总结一遍。
+**结尾**：结果 → 还没解决的 → 读者今天能做的第一步 → 链接。自家产品放最后，一段以内（新闻稿除外）。不要把正文再总结一遍。
 
 **文体**：案例和观点文默认用「である」，知识文和新闻稿用「です・ます」。原稿或连载已经用了另一种，就保持原样并提一句。一篇里不混用。
 
@@ -90,10 +91,10 @@ description: 写、改、审日语长文章的方法：note 文章、官网日�
 跑机械检查：
 
 ```bash
-python3 <这个 skill 的目录>/scripts/check_article.py 文章.md --type case
+python3 "$HOME/.claude/skills/japanese-article-writing/scripts/check_article.py" 文章.md --type case
 ```
 
-`--type` 选 case、knowledge、opinion、press；有不想用的词，加 `--avoid "—,24時間"`。它只查得出标题长度、开头有没有数字、段落长短、哪些段落没有数字和原话。提示是线索，不用为了清零去改自然的句子。
+装在别处就换成实际路径。`--type` 选 case、knowledge、opinion、press、story；有不想用的词，加 `--avoid "—,24時間"`。它查标题长度、开头的数字和套话、段落长短、没有数字和原话的段落、栏目名小标题、虚构例子里的效果数字、文体混用。提示是线索，不用为了清零去改自然的句子。
 
 再自己看这几条：
 
@@ -103,7 +104,7 @@ python3 <这个 skill 的目录>/scripts/check_article.py 文章.md --type case
 - 每个数字都能指出出处吗？前后比较是同一个口径吗？标题里的变化有没有混进一次性的整理、季节或人手变动？正文里的说法和标题打架，就改标题
 - 有没有一处让人意外，或写明了限度？
 
-日语润色放最后。装了 yomiyasu，且用户点名或平时要求用，就用它。润色不能改数字、主语和语气强弱。
+日语润色放最后，用户有常用的校对工具就用那个。润色不能改数字、主语和语气强弱。
 
 ## 交付
 
