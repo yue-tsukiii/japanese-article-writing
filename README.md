@@ -1,0 +1,51 @@
+# japanese-article-writing
+
+English · [中文](README.zh.md) · [日本語](README.ja.md)
+
+**Write Japanese business articles that have something to say.** A Claude Code skill for note articles, company blogs, customer stories and press releases.
+
+A thin article usually has too little material, and polishing the sentences won't fix that. So this skill checks the material first. If the numbers or the story are missing, it gives you a list of questions to ask instead of making things up.
+
+## Install
+
+```bash
+git clone https://github.com/yue-tsukiii/japanese-article-writing.git ~/.claude/skills/japanese-article-writing
+```
+
+Then ask Claude Code:
+
+- "Write a Japanese note article about how we cut our stocktaking time"
+- "This Japanese draft feels empty. What's wrong with it?"
+- "Give me better titles and headings for this article"
+
+The skill's own instructions are in Chinese. You can talk to Claude in any language.
+
+## How it works
+
+1. **Material**: who, before, what was done, what went wrong, after, limits
+2. **Type**: one per article. Customer story, search article, opinion piece or press release, each with its own order of sections
+3. **Title and headings**: read the headings alone and you should get the whole story
+4. **Text**: a number and the result in the first 300 characters, one point per paragraph, something concrete in every paragraph
+5. **Check**: a small script flags long titles, long paragraphs and paragraphs with nothing concrete in them
+
+## The check script
+
+Needs only Python 3.
+
+```bash
+python3 scripts/check_article.py article.md --type case --avoid "—,24時間"
+```
+
+It gives hints, not a score.
+
+## Your own rules
+
+Put them in `references/house.md`: names, words to avoid, who checks the facts. The skill reads that file if it exists, and git ignores it.
+
+## Where it comes from
+
+Patterns from popular note articles, PR TIMES releases and its official writing guides, Nikkei reports, and the blogs and customer stories of Japanese SaaS companies, read in December 2026. The sample is small, so treat them as common practice, not proven rules. Article titles are quoted as examples and belong to their authors.
+
+## License
+
+MIT

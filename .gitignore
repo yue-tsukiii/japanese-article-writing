@@ -1,0 +1,4 @@
+.DS_Store
+__pycache__/
+# 自己的规则不上传
+references/house.md
