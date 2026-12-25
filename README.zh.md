@@ -2,13 +2,14 @@
 
 [English](README.md) · 中文 · [日本語](README.ja.md)
 
-**写有内容的日语商业文章。** 一个 Claude Code skill，用来写 note、公司 blog、客户案例和新闻稿。
+**写有内容的日语商业文章。** 给 AI 用的 skill，用来写 note、公司 blog、客户案例和新闻稿。
 
 文章空，多半是素材不够，改句子没用。所以这个 skill 先查素材。缺数字、缺经过，它会列出该问的问题，不会自己编。
 
 ## 安装
 
 ```bash
+# 这是 Claude Code 的目录，别的 AI 换成它自己放 skill 的目录
 git clone https://github.com/yue-tsukiii/japanese-article-writing.git ~/.claude/skills/japanese-article-writing
 ```
 

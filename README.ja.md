@@ -2,17 +2,18 @@
 
 [English](README.md) · [中文](README.zh.md) · 日本語
 
-**中身のある日本語のビジネス記事を書くための Claude Code スキルです。** note、自社ブログ、導入事例、プレスリリースに使えます。
+**中身のある日本語のビジネス記事を書くための、AI 用のスキルです。** note、自社ブログ、導入事例、プレスリリースに使えます。
 
 記事が薄くなる原因の多くは材料不足で、文章を直しても解決しません。このスキルは最初に材料を確かめます。数字や経緯が足りなければ、話を作らず、誰に何を聞けばよいかを一覧で返します。
 
 ## インストール
 
 ```bash
+# Claude Code の場合の保存先です。ほかの AI では、その AI のスキル用フォルダに変えてください
 git clone https://github.com/yue-tsukiii/japanese-article-writing.git ~/.claude/skills/japanese-article-writing
 ```
 
-あとは Claude Code に頼むだけです。
+あとは、お使いの AI に頼むだけです。
 
 - 「棚卸しの時間を減らした話を、noteの記事にして」
 - 「この原稿、中身が薄い気がする。どこが悪い？」

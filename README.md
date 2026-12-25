@@ -2,23 +2,24 @@
 
 English · [中文](README.zh.md) · [日本語](README.ja.md)
 
-**Write Japanese business articles that have something to say.** A Claude Code skill for note articles, company blogs, customer stories and press releases.
+**Write Japanese business articles that have something to say.** A skill for AI, covering note articles, company blogs, customer stories and press releases.
 
 A thin article usually has too little material, and polishing the sentences won't fix that. So this skill checks the material first. If the numbers or the story are missing, it gives you a list of questions to ask instead of making things up.
 
 ## Install
 
 ```bash
+# This is Claude Code's folder. For another AI, use its own skills folder.
 git clone https://github.com/yue-tsukiii/japanese-article-writing.git ~/.claude/skills/japanese-article-writing
 ```
 
-Then ask Claude Code:
+Then ask your AI:
 
 - "Write a Japanese note article about how we cut our stocktaking time"
 - "This Japanese draft feels empty. What's wrong with it?"
 - "Give me better titles and headings for this article"
 
-The skill's own instructions are in Chinese. You can talk to Claude in any language.
+The skill's own instructions are in Chinese. You can talk to your AI in any language.
 
 ## How it works
 
